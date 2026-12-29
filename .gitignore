@@ -1,0 +1,6 @@
+# Original iPhone photos (contain GPS location data; the site uses images/profile.jpg)
+*.heic
+*.HEIC
+
+# macOS
+.DS_Store
